@@ -30,7 +30,7 @@
   1. Install mongoDB, please follow instructions of OS you are using from https://www.mongodb.com/docs/manual/installation/
   2. Locate `backend` folder on your terminal
   3. Run `npm install` to install packages
-  4. Run `npm start` to run backend server
+  4. Run `npm start` to run backend server on http://localhost:8000
 
 # Contribute to project
   ## 1. Assign
