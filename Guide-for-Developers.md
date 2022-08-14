@@ -30,7 +30,7 @@
   1. Install mongoDB, please follow instructions of OS you are using from https://www.mongodb.com/docs/manual/installation/
   2. Locate `backend` folder on your terminal
   3. Run `npm install` to install packages
-  4. Run `npm start` to run backend server on http://localhost:8000
+  4. Run `npm start` to run backend server. http://localhost:8000 is the backend url.
 
 # Contribute to project
   ## 1. Assign
@@ -40,16 +40,17 @@
   - If you engage bugs or have ideas for project, go to Issue on club website repo and create a new one
   - Add tags for issue in `Labels` section on the right
   - An image to describe the issue is recommended for clarity
-  ## 3. Create branch
+  ## 3. Create branch & start the project
   - On your IDE, if you had github plugins, create a new branch from `main`
-  - Install packages if needed
+  - Locate `/client` and `/backend` folders on the terminal and run `npm install` for both if packages are not installed
+  - Start frontend server and backend server. Use http://localhost:3000 to view output of the website 
   - Start implementing your code on the branch 
   ## 4. Push a commit
   - Before you commit:
-      + For frontend, locate `client` folder on the terminal. Run `npm run format:fix'. 
+      + For frontend, in `client` directory on the terminal. Run `npm run format:fix`. 
       + (Backend instruction)
   - Add all formatted files to the commit
-  - If you see any errors or warnings on the terminal after you run format command. You must fix those errors, and reformat again
+  - If you see any errors or warnings on the terminal after you run format command. You must fix those errors, and reformat again.
   - Push your commit
   ## 5. Raise a PR
   - Create a PR, on the left side of arrow select `Computer-Science-Club-OCC/Computer-Science-Club-OCC.github.io`, choose `main`. 
