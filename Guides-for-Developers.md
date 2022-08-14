@@ -1,0 +1,59 @@
+
+# Setup Developer Environment 
+## 1. Basic setups
+
+  1. Install `Node.js` Recommend using version 14
+  2. Install `git`
+      * For Windows, install from https://gitforwindows.org/
+      * For macOS and Linux, see https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
+  3. Clone OCC Club Website Project
+      * Method 1:
+        - Open command line, navigate the directory you want to clone the project
+          + For windows, `cd dir_1/dir_2/...`
+          + For macOS and Linux, `cd ~/dir_1/dir_2/...`
+        - Type `git clone https://github.com/Computer-Science-Club-OCC/Computer-Science-Club-OCC.github.io.git`
+      * Method 2:
+        - Go to https://github.com/Computer-Science-Club-OCC/Computer-Science-Club-OCC.github.io.git
+        - Click to `Code` and then Download zip
+        - Extract zip file
+  4. Install your favorite IDE (if you already had IDE you can skip this step)
+## 2. Frontend setup
+
+  1. Open command line, locate `<project_root_dir>/client`
+  2. To install frontend packages, run `npm install`
+  3. To build, run `npm run build`
+  4. To start frontend, run `npm start`. Browser opens automatically with url http://localhost:3000   
+  5. In case lint errors appears, run `npm run format:fix` to format files, then start the frontend server
+  
+## 3. Backend setup
+
+  1. Install mongoDB, please follow instructions of OS you are using from https://www.mongodb.com/docs/manual/installation/
+  2. Locate `backend` folder on your terminal
+  3. Run `npm install` to install packages
+  4. Run `npm start` to run backend server
+
+# Contribute to project
+  ## 1. Assign
+  - Go to `Issue` tab on https://github.com/Computer-Science-Club-OCC/Computer-Science-Club-OCC.github.io.git
+  - Choose an issue you like to contribute, assign yourself at `Assignees` on the right
+  ## 2. Raise an Issue
+  - If you engage bugs or have ideas for project, go to Issue on club website repo and create a new one
+  - Add tags for issue in `Labels` section on the right
+  - An image to describe the issue is recommended for clarity
+  ## 3. Create branch
+  - On your IDE, if you had github plugins, create a new branch from `main`
+  - Install packages if needed
+  - Start implementing your code on the branch 
+  ## 4. Push a commit
+  - Before you commit:
+      + For frontend, locate `client` folder on the terminal. Run `npm run format:fix'. 
+      + (Backend instruction)
+  - Add all formatted files to the commit
+  - Push your commit
+  ## 5. Raise a PR
+  - Create a PR, on the left side of arrow select `Computer-Science-Club-OCC/Computer-Science-Club-OCC.github.io`, choose `main`. 
+  - Add descriptions for your PR. Add image to describe your PR is recommended. Make sure you mention the issue you assigned earlier by `#issue_number` in the description.
+  - Assign yourself at `Assignees`, and add tags at `Labels`
+  - Assign a `Reviewer` if you think your PR is ready to merge
+  - Fix bugs based on the reviewer's feedbacks
+  - Once the reviewer approves, you can merge your PR to `main` branch
