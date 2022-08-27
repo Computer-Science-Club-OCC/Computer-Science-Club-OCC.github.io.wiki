@@ -27,10 +27,24 @@
   
 ## 3. Backend setup
 
-  1. Install mongoDB, please follow instructions of OS you are using from https://www.mongodb.com/docs/manual/installation/
+  1. Install mongoDB Community version 5 from https://www.mongodb.com/try/download/community.  
+     Please follow instructions of OS you are using from https://www.mongodb.com/docs/manual/installation/  
+     - After installed,
+         * For Windows:
+            + Open `Edit System Environment Variables` > `Environment Variables`.  
+            + At `User variables for <your_username>` select `Path` > `Edit`.  
+            + Add path you installed mongoDB. For example: `C:\Program Files\MongoDB\Server\5.0\bin`
+         * For Linux:
+            + In terminal, check `sudo systemctl status mongod`. If not active, do `sudo systemctl enable mongod`  
+  
+     - Check mongoDB if it is install by typing `mongo --version` in terminal.  
+  
+     - It is optional to install `MongoDB Compass GUI` for easily interacting with database. Or, you can interact with it through terminal.
+
   2. Locate `backend` folder on your terminal
   3. Run `npm install` to install packages
   4. Run `npm start` to run backend server. http://localhost:8000 is the backend url.
+  5. For testing api, recommend using `Postman` or `Insomia`
 
 # Contribute to project
   ## 1. Assign
