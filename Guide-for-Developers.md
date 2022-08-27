@@ -44,7 +44,7 @@
   2. Locate `backend` folder on your terminal
   3. Run `npm install` to install packages
   4. Run `npm start` to run backend server. http://localhost:8000 is the backend url.
-  5. For testing api, recommend using `Postman` or `Insomia`
+  5. For testing api, recommend using `Postman` or `Insommia`
 
 # Contribute to project
   ## 1. Assign
