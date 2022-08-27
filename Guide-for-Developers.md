@@ -17,9 +17,10 @@
         - Click to `Code` and then Download zip
         - Extract zip file
   4. Install your favorite IDE (if you already had IDE you can skip this step)
+
 ## 2. Frontend setup
 
-  1. Open command line, locate `<project_root_dir>/client`
+  1. Open the project folder with your IDE, type 'cd client` on the terminal.
   2. To install frontend packages, run `npm install`
   3. To build, run `npm run build`
   4. To start frontend, run `npm start`. Browser opens automatically with url http://localhost:3000   
@@ -27,7 +28,7 @@
   
 ## 3. Backend setup
 
-  1. Install mongoDB Community version 5 from https://www.mongodb.com/try/download/community.  
+  1. Install mongoDB Community verson 5 from https://www.mongodb.com/try/download/community.  
      Please follow instructions of OS you are using from https://www.mongodb.com/docs/manual/installation/  
      - After installed,
          * For Windows:
@@ -39,9 +40,9 @@
   
      - Check mongoDB if it was installed by typing `mongo --version` in terminal.  
   
-     - It is optional to install `MongoDB Compass GUI` for easily interacting with database. Or, you can interact with it through terminal.
+     - It is optional to install `MongoDB Compass GUI` for easily interacting with database. Or, you can interact with it on terminal by `mongo` command.
 
-  2. Locate `<project_root_dir>/backend` folder on your terminal
+  2. Open the project folder with your IDE, type 'cd backend` on the terminal.
   3. Run `npm install` to install packages
   4. Run `npm start` to run backend server. http://localhost:8000 is the backend url.
   5. For testing API, recommend using `Postman` or `Insomnia`
@@ -60,9 +61,9 @@
   - Start frontend server and backend server. Use http://localhost:3000 to view output of the website 
   - Start implementing your code on the branch 
   ## 4. Push a commit
-  - Before you commit:
-      + For frontend, in `client` directory on the terminal. Run `npm run format:fix`. 
-      + (Backend instruction)
+  - Before you commit:  
+         + For frontend, run `npm run format:fix`.  
+         + For backend, run `npm run test`, then `npm run format:fix`.  
   - Add all formatted files to the commit
   - If you see any errors or warnings on the terminal after you run format command. You must fix those errors, and reformat again.
   - Push your commit
