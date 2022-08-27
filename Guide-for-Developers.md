@@ -37,16 +37,16 @@
          * For Linux:
             + In terminal, check `sudo systemctl status mongod`. If not active, do `sudo systemctl enable mongod`  
   
-     - Check mongoDB if it is install by typing `mongo --version` in terminal.  
+     - Check mongoDB if it was installed by typing `mongo --version` in terminal.  
   
      - It is optional to install `MongoDB Compass GUI` for easily interacting with database. Or, you can interact with it through terminal.
 
-  2. Locate `backend` folder on your terminal
+  2. Locate `<project_root_dir>/backend` folder on your terminal
   3. Run `npm install` to install packages
   4. Run `npm start` to run backend server. http://localhost:8000 is the backend url.
   5. For testing API, recommend using `Postman` or `Insomnia`
 
-# Contribute to project
+# Contribute to Project
   ## 1. Assign
   - Go to `Issue` tab on https://github.com/Computer-Science-Club-OCC/Computer-Science-Club-OCC.github.io.git
   - Choose an issue you like to contribute, assign yourself at `Assignees` on the right
