@@ -65,7 +65,7 @@
          + For frontend, run `npm run format:fix`.  
          + For backend, run `npm run test`, then `npm run format:fix`.  
   - Add all formatted files to the commit
-  - If you see any errors or warnings on the terminal after you run format command. You must fix those errors, and reformat again.
+  - If you see any errors or warnings on the terminal after you run format command. You must fix those errors, and format again.
   - Push your commit
   ## 5. Raise a PR
   - Create a PR, on the left side of arrow select `Computer-Science-Club-OCC/Computer-Science-Club-OCC.github.io`, choose `main`. 
