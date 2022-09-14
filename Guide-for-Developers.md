@@ -44,8 +44,20 @@
 
   2. Open the project folder with your IDE, type 'cd backend` on the terminal.
   3. Run `npm install` to install packages
-  4. Run `npm start` to run backend server. http://localhost:8000 is the backend url.
+  4. Run `npm start` to run backend server. 127.0.0.1:8000 is the backend url.
   5. For testing API, recommend using `Postman` or `Insomnia`
+
+### MongoDB Setup for macOS
+Assuming you installed mongo using homebrew, follow these instructions (originally from [here](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-os-x/#run-mongodb-community-edition))
+1. In your terminal, run `brew services start mongodb-community@5.0`.
+2. Using MongoDB Compass, connect to the URI: `mongodb://127.0.0.1:27017`
+3. The backend terminal should now display the text:  
+`MongoDB status: Connected`  
+`cs_club Collection is available`
+4. In MongoDB Compass, you can now add data to the empty collections within `cs_club`.
+5. Once finished, run `brew services stop mongodb-community@5.0`
+
+
 
 # Contribute to Project
   ## 1. Assign
