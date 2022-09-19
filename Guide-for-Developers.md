@@ -8,43 +8,44 @@
       * For macOS and Linux, see https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
   3. Clone OCC Club Website Project
       * Method 1:
-        - Open command line, navigate the directory you want to clone the project
+        - Open the command line, navigate the directory you want to clone the project
           + For windows, `cd dir_1/dir_2/...`
           + For macOS and Linux, `cd ~/dir_1/dir_2/...`
         - Type `git clone https://github.com/Computer-Science-Club-OCC/Computer-Science-Club-OCC.github.io.git`
       * Method 2:
         - Go to https://github.com/Computer-Science-Club-OCC/Computer-Science-Club-OCC.github.io.git
-        - Click to `Code` and then Download zip
-        - Extract zip file
-  4. Install your favorite IDE (if you already had IDE you can skip this step)
+        - Click to `Code` and then Download the zip file
+        - Extract the zip file
+  4. Install your favorite IDE or code editor. We recommend Visual Studio Code. (if you already have an IDE you can skip this step)
 
-## 2. Frontend setup
 
-  1. Open the project folder with your IDE, type 'cd client` on the terminal.
-  2. To install frontend packages, run `npm install`
+## 2. Front-end setup
+
+  1. Open the project folder with your IDE, and type 'cd client` on the terminal.
+  2. To install front-end packages, run `npm install`
   3. To build, run `npm run build`
-  4. To start frontend, run `npm start`. Browser opens automatically with url http://localhost:3000   
-  5. In case lint errors appears, run `npm run format:fix` to format files, then start the frontend server
+  4. To start the front-end, run `npm start`. The browser opens automatically with url http://localhost:3000   
+  5. In case lint errors appears, run `npm run format:fix` to format files, then start the front-end server
   
 ## 3. Backend setup
 
-  1. Install mongoDB Community verson 5 from https://www.mongodb.com/try/download/community.  
-     Please follow instructions of OS you are using from https://www.mongodb.com/docs/manual/installation/  
-     - After installed,
+  1. Install MongoDB Community version 5 from https://www.mongodb.com/try/download/community.  
+     Please follow the instructions of the OS you are using from https://www.mongodb.com/docs/manual/installation/  
+     - After installation,
          * For Windows:
             + Open `Edit System Environment Variables` > `Environment Variables`.  
             + At `User variables for <your_username>` select `Path` > `Edit`.  
-            + Add path you installed mongoDB. For example: `C:\Program Files\MongoDB\Server\5.0\bin`
+            + Add the path you installed MongoDB. For example: `C:\Program Files\MongoDB\Server\5.0\bin`
          * For Linux:
-            + In terminal, check `sudo systemctl status mongod`. If not active, do `sudo systemctl enable mongod`  
+            + In the terminal, check `sudo systemctl status mongod`. If not active, do `sudo systemctl enable mongod`  
   
-     - Check mongoDB if it was installed by typing `mongo --version` in terminal.  
+     - Check MongoDB if it was installed by typing `mongo --version` in the terminal.  
   
-     - It is optional to install `MongoDB Compass GUI` for easily interacting with database. Or, you can interact with it on terminal by `mongo` command.
+     - It is optional to install `MongoDB Compass GUI` for easily interacting with the database. Or, you can interact with it on the terminal by the `mongo` command.
 
-  2. Open the project folder with your IDE, type 'cd backend` on the terminal.
+  2. Open the project folder with your IDE, and type 'cd backend` on the terminal.
   3. Run `npm install` to install packages
-  4. Run `npm start` to run backend server. 127.0.0.1:8000 is the backend url.
+  4. Run `npm start` to run the backend server. `127.0.0.1:8000` is the backend url.
   5. For testing API, recommend using `Postman` or `Insomnia`
 
 ### MongoDB Setup for macOS
@@ -61,28 +62,28 @@ Assuming you installed mongo using homebrew, follow these instructions (original
 
 # Contribute to Project
   ## 1. Assign
-  - Go to `Issue` tab on https://github.com/Computer-Science-Club-OCC/Computer-Science-Club-OCC.github.io.git
+  - Go to the `Issue` tab on https://github.com/Computer-Science-Club-OCC/Computer-Science-Club-OCC.github.io.git
   - Choose an issue you like to contribute, assign yourself at `Assignees` on the right
   ## 2. Raise an Issue
-  - If you engage bugs or have ideas for project, go to Issue on club website repo and create a new one
-  - Add tags for issue in `Labels` section on the right
+  - If you engage bugs or have ideas for the project, go to Issue on the club website repo and create a new one
+  - Add tags for issues in the `Labels` section on the right
   - An image to describe the issue is recommended for clarity
-  ## 3. Create branch & start the project
-  - On your IDE, if you had github plugins, create a new branch from `main`
+  ## 3. Create a branch & start the project
+  - On your IDE, if you had GitHub plugins, create a new branch from `main`
   - Locate `/client` and `/backend` folders on the terminal and run `npm install` for both if packages are not installed
-  - Start frontend server and backend server. Use http://localhost:3000 to view output of the website 
+  - Start frontend server and backend server. Use http://localhost:3000 to view the output of the website 
   - Start implementing your code on the branch 
   ## 4. Push a commit
   - Before you commit:  
          + For frontend, run `npm run format:fix`.  
          + For backend, run `npm run test`, then `npm run format:fix`.  
   - Add all formatted files to the commit
-  - If you see any errors or warnings on the terminal after you run format command. You must fix those errors, and format again.
+  - If you see any errors or warnings on the terminal after you run the format command. You must fix those errors, and format them again.
   - Push your commit
   ## 5. Raise a PR
-  - Create a PR, on the left side of arrow select `Computer-Science-Club-OCC/Computer-Science-Club-OCC.github.io`, choose `main`. 
-  - Add descriptions for your PR. Add image to describe your PR is recommended. Make sure you mention the issue you assigned earlier by `#issue_number` in the description.
+  - Create a PR, on the left side of the arrow select `Computer-Science-Club-OCC/Computer-Science-Club-OCC.github.io`, choose `main`. 
+  - Add descriptions for your PR. Have a good summary of your overall commits, and include WHY you made them. Adding images to describe your PR is recommended. Make sure you mention the issue you assigned earlier by `#issue_number` in the description.
   - Assign yourself at `Assignees`, and add tags at `Labels`
   - Assign a `Reviewer` if you think your PR is ready to merge
-  - Fix bugs based on the reviewer's feedbacks
+  - Fix bugs based on the reviewer's feedback
   - Once the reviewer approves, you can merge your PR to `main` branch
