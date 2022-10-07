@@ -1,6 +1,6 @@
 
 # Setup Developer Environment 
-## 1. Basic setups
+## 1. Basic setup
 
   1. Install `Node.js` Recommend using version 14
   2. Install `git`
@@ -48,7 +48,7 @@
   4. Run `npm start` to run the backend server. `127.0.0.1:8000` is the backend url.
   5. For testing API, recommend using `Postman` or `Insomnia`
 
-### MongoDB Setup for macOS
+### (Optional if not using Docker) Using MongoDB for macOS
 Assuming you installed mongo using homebrew, follow these instructions (originally from [here](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-os-x/#run-mongodb-community-edition))
 1. In your terminal, run `brew services start mongodb-community@5.0`.
 2. Using MongoDB Compass, connect to the URI: `mongodb://127.0.0.1:27017`
@@ -58,6 +58,45 @@ Assuming you installed mongo using homebrew, follow these instructions (original
 4. In MongoDB Compass, you can now add data to the empty collections within `cs_club`.
 5. Once finished, run `brew services stop mongodb-community@5.0`
 
+## 4. Docker & Docker Compose setup
+We recommend installing Docker Desktop, which includes Docker Engine, CLI client, and Docker Compose. Docker Compose will create a containerized environment for the frontend, backend, and mongo, so you don't have to worry about creating a separate mongo database and the versions of all dependencies will be consistent with other developers.
+
+Go to "Install Docker Desktop" for your respective OS and follow the instructions to install [here](https://docs.docker.com/desktop/).
+
+For easy development within VS Code, you can also install the Docker extension through Microsoft [here](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker).
+
+
+- To quickly start the entire stack on any machine with docker:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If developing in a different branch/PR, run `docker-compose build --no-cache` first
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Run `docker-compose up` in the root folder's terminal. (You should not have to cd into the frontend or backend folder)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Note**: The first time this is run, building the container will take around 10 minutes. 
+
+- To run just a mongo instance:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`docker-compose up -d mongo`
+
+
+- Stopping the environment:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`docker-compose down`
+
+- Rebuild All Containers:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`docker-compose build`
+
+- Cleaning Docker Env
+Deleting the mongo container will delete all data in the database
+
+- Stop the container(s) using the following command: 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`docker-compose down --volumes`
+
+- Delete all images using the following command: 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`docker image prune -a`
 
 
 # Contribute to Project
