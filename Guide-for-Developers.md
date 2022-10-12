@@ -109,6 +109,8 @@ Deleting the mongo container will delete all data in the database
   - An image to describe the issue is recommended for clarity
   ## 3. Create a branch & start the project
   - On your IDE, if you had GitHub plugins, create a new branch from `main`
+  - Name your branch as `<your_name>-issue-title`. In case you work a feature that is not stated on github issues, 
+       name it as `<your_name>-feature-name`
   - Locate `/client` and `/backend` folders on the terminal and run `npm install` for both if packages are not installed
   - Start frontend server and backend server. Use http://localhost:3000 to view the output of the website 
   - Start implementing your code on the branch 
