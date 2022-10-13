@@ -68,9 +68,11 @@ For easy development within VS Code, you can also install the Docker extension t
 
 - To quickly start the entire stack on any machine with docker:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If developing in a different branch/PR, run `docker-compose build --no-cache` first
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. First make sure your Docker Desktop is running
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Run `docker-compose up` in the root folder's terminal. (You should not have to cd into the frontend or backend folder)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. If developing in a different branch/PR, run `docker-compose build --no-cache` 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Run `docker-compose up` in the root folder's terminal. (You should not have to cd into the frontend or backend folder)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Note**: The first time this is run, building the container will take around 10 minutes. 
 
@@ -115,13 +117,15 @@ Deleting the mongo container will delete all data in the database
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Please, do not add <>. These formats also apply to forked repos  
 
-  - Locate `/client` and `/backend` folders on the terminal and run `npm install` for both if packages are not installed
-  - Start frontend server and backend server. Use http://localhost:3000 to view the output of the website 
+  - Run the docker commands to automatically start the project (Docker & Docker Compose setup)
+    - For manual steps: 
+      - Locate `/client` and `/backend` folders on the terminal and run `npm install` for both if packages are not installed
+      - Start frontend server and backend server. Use http://localhost:3000 to view the output of the website 
   - Start implementing your code on the branch 
   ## 4. Push a commit
   - Before you commit:  
-         + For frontend, run `npm run format:fix`.  
-         + For backend, run `npm run test`, then `npm run format:fix`.  
+    - For frontend, run `npm run format:fix`.  
+    - For backend, run `npm run test`, then `npm run format:fix`.  
   - Add all formatted files to the commit
   - If you see any errors or warnings on the terminal after you run the format command. You must fix those errors, and format them again.
   - Push your commit
