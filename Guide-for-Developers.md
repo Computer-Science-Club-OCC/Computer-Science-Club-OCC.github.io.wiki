@@ -55,7 +55,7 @@ Assuming you installed mongo using homebrew, follow these instructions (original
 3. The backend terminal should now display the text:  
 `MongoDB status: Connected`  
 `cs_club Collection is available`
-4. In MongoDB Compass, you can now add data to the empty collections within `cs_club`.
+4. In MongoDB Compass, you can now add data to the empty collections within `occ_csc`.
 5. Once finished, run `brew services stop mongodb-community@5.0`
 
 ## 4. Docker & Docker Compose setup
