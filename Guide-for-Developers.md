@@ -110,7 +110,7 @@ Deleting the mongo container will delete all data in the database
   - If you engage bugs or have ideas for the project, go to Issue on the club website repo and create a new one
   - Add tags for issues in the `Labels` section on the right
   - An image to describe the issue is recommended for clarity
-  - On the right panel, Projects section, add "CS website issues", then select TODO 
+  - On the right panel, Projects section, add "CS website issues", then select ToDo
   ## 3. Create a branch & start the project
   - On your IDE, if you had GitHub plugins, create a new branch from `main`
   - Name your branch as following formats: 
