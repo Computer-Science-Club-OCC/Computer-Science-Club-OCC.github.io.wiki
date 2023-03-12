@@ -21,7 +21,7 @@
 
 ## 2. Front-end setup
 
-  1. Open the project folder with your IDE, and type 'cd client` on the terminal.
+  1. Open the project folder with your IDE, and type `cd client` on the terminal.
   2. To install front-end packages, run `npm install`
   3. To build, run `npm run build`
   4. To start the front-end, run `npm start`. The browser opens automatically with url http://localhost:3000   
