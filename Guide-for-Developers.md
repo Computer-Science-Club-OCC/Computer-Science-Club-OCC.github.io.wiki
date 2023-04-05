@@ -127,7 +127,7 @@ Deleting the mongo container will delete all data in the database
   ## 4. Push a commit
   - Before you commit:  
     - For frontend: run `npm run lint` then fix any lint errors. Then run `npm run format:fix`.  
-    - For backend, run `npm run lint` then fix any lint errors. run `npm run test`, then `npm run format:fix`.  
+    - For backend, run `npm run lint` then fix any lint errors. Run `npm run test` to test. Then `npm run format:fix`.  
   - Add all formatted files to the commit
   - If you see any errors or warnings on the terminal after you run the format command. You must fix those errors, and format them again.
   - Push your commit
