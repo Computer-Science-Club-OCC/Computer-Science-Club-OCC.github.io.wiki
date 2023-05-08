@@ -37,7 +37,8 @@
             + At `User variables for <your_username>` select `Path` > `Edit`.  
             + Add the path you installed MongoDB. For example: `C:\Program Files\MongoDB\Server\5.0\bin`
          * For Linux:
-            + In the terminal, check `sudo systemctl status mongod`. If not active, do `sudo systemctl enable mongod`  
+            + In the terminal, check `sudo systemctl status mongod`. If not active, do `sudo systemctl enable mongod`
+            + Note that the test runner will fail on systems with versions of libssl > 1.1 due to an incompatibility of mongodb memory server.
   
      - Check MongoDB if it was installed by typing `mongo --version` in the terminal.  
   
